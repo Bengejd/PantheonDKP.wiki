@@ -3,6 +3,8 @@ Officers will have an additional tab in their PDKP addon called "Adjust". This w
 ## Entry Preview
 The entry preview will show you a live example of what your DKP entry will look like when you are finished creating it. This will allow you to make sure that you have the correct member(s) selected, and that your entry has all of the required information to be valid for submission.
 
+![PDKP_Entry_Adjustment_Tab](https://github.com/Bengejd/PantheonDKP/raw/release/Media/Github/PantheonDKP_Item_Win_example.jpg)
+
 ## Entry Details
 
 The entry details section is the bread and butter of the addon. It is where you will award DKP for anyone and everyone in the guild. 
