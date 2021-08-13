@@ -2,17 +2,14 @@
 * [Officer Only]()
     * [DKP Adjustments](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Adjustments)
     * [DKP Officer](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Officer)
+    * [Syncing DKP](https://github.com/Bengejd/PantheonDKP/wiki/Syncing-DKP)
 
 * [General Usage]()
     * [Accessing PDKP]()
     * [Bidding]()
     * [Raid Tools]()
-    * [Syncing Data]()
 * [Officer Only]()
-
-    * [
     * [Starting an Auction]()
-    * [
 * [Guild Leader Only]()
     * [Addon Permission]()
 
@@ -25,5 +22,3 @@ Home
 Bidding on Items
 Officer Features
 Raid Tools
-Syncing Data
- Add 
