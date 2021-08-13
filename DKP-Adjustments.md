@@ -1,1 +1,29 @@
-init
+Officers will have an additional tab in their PDKP addon called "Adjust". This will show you two new sections, one called "Entry Preview" and the other called "Entry Details". Don't worry about Entry Preview just yet, we'll get to that in a second.
+
+## Entry Details
+
+The entry details section is the bread and butter of the addon. It is where you will award DKP for anyone and everyone in the guild. 
+
+### Creating a DKP Adjustment
+
+To create a DKP Adjustment, please find the character(s) on the left-hand side of your PDKP window. You can follow the traditional thought process when selecting single or multiple characters. 
+
+#### Selection Types:
+- <ins>Regular Click</ins>: Will select a new member in the list, and de-select anyone else who was previously selected.
+- <ins>Ctrl-Click</ins>: Will select a new member in the list, without de-selecting anyone else who is currently selected.
+- <ins>Shift-Click</ins>: 
+    - No selections: Will select a new member in the list, without de-selecting anyone else who is currently selected.
+    - Has selections: Will select all members between your previous selection and the currently selected member.
+
+Once you have selected the member(s) that you want to make an adjustment for, you can then select the reason for the adjustment in the "Reason" dropdown. Currently, the only supported reasons are "Boss Kill", "Item Win", "Other", "Decay".
+
+#### Adjustment Reasons
+
+- <ins>**Boss Kill**</ins>: When selecting Boss Kill as the adjustment reason, you will see a new dropdown popup called "Raid Boss" allowing you to award DKP for whatever raid boss you select, ordered by the raid name & phase that they release (future phase raids are not shown).
+    - Amount Value: 10 DKP (Not configurable at this moment). 
+- <ins>**Item Win**</ins>: When selecting the "Item Win" adjustment reason, you will see a text box appear. You can leave this blank, which will show "Not Linked" in the entry history. You can manually type in the item name (which will show the item name, but not the item link), or you can allow the addon to automatically set the item link when doing bids.
+    - Amount Value: Will always be negative for Item Wins.
+- <ins>**Other**</ins>: When selecting the "Other" adjustment reason, you will see a text box appear called "Other". In this box, you can type whatever the reason is for the adjustment, or simply leave it blank.
+    - Amount Value: Whatever amount you want it to be.
+- <ins>**Decay**</ins>: When selecting the "Decay" adjustment reason, you will notice that there is no amount box present. This is completely normal and expected. Decay values for weekly decay are set to 10% of a member's DKP. You can (and should) select all members of the guild, when doing a weekly decay entry. The. Eventually, this will be automated so that Officers do not have to worry about doing the weekly decay entry.
+    - Amount Value: Hidden, but really 10%.
