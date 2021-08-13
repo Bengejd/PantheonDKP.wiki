@@ -34,3 +34,15 @@ Once you have selected the member(s) that you want to make an adjustment for, yo
     - Amount Value: Hidden, but really 10%.
 
 When you are all finished with your adjustment, simply click the "Submit" button in the bottom right-hand corner of the window, and the entry will be created. Loot-related entries are placed in the "Loot" tab, and all other entries are placed in the "History" tab for easy viewing.
+
+## Deleting an Entry
+
+Mistakes happen, and sometimes you need to revert a DKP entry that has already been submitted. That's ok, you can easily do this by going to the corresponding tab: 
+- History: For non-loot-related entries.
+- Loot: For loot-related entries.
+
+Once you have located the entry that you want to delete, expand the entry in question and Shift Right-Click the reason text. Afterward, you will receive a popup confirming that you want to delete the entry. If you confirm the deletion, the entry will be reverted. After deleting an entry, it will be hidden from its corresponding list, and the DKP totals will be recalibrated as necessary. 
+
+You will also notice that the addon will create a new entry with the reason set as "DKP Correction", with the appropriate DKP given back. This is to simplify syncing. As a result, entries are never truly deleted from the database and are instead marked as deleted - which hides them, and then an inverse duplicate entry is created to "revert" it.
+
+All entries in the database can be "deleted", as well as their corresponding "DKP Correction" entries, with the exception of "Decay" entries. If you delete a correct Decay entry, you must re-create the Decay entry manually.
