@@ -41,3 +41,20 @@ Situations where overwriting would make sense:
 ### Automatic Sync (Currently Disabled).
 
 Previously, the addon would sync data between officers automatically upon logging in or reloading their game, ensuring that everyone on your leadership team had up-to-date entries in their database, and as a result - up-to-date DKP totals. Due to a bug, this caused excessive lag within the leadership team and had to be disabled until the bug can be tracked down and fixed.
+
+## Syncing Guards
+- <ins>**In Combat**</ins>: While in combat, you will automatically cache any merge or overwrite messages that you receive. Once combat drops, you will automatically process the sync as necessary. 
+    - Exception: Single Entry submissions as they do not require abnormal amounts of processing. 
+- <ins>**In an Instance**</ins>: While you are in an instance (raid, party, battleground) you will automatically cache any merge or overwrite messages that you receive. Once you leave the instance, these will be processed like normal. 
+    - Exception: Single Entry submissions as they do not require abnormal amounts of processing. 
+    - Exception: If the origin of the sync is someone within your raid/party.
+
+Please note: Your cache does not persist between sessions, meaning that if you log off before it has time to process, you will have to receive another sync, later on.
+
+## DKP Tampering Guard
+There are a number of guards in place to prevent tampering of DKP totals and Entries.
+
+- <ins>**Encrypted Entries**</ins>: To prevent anyone from tampering with the addon entries, when they are saved to the database they are automatically encrypted and compressed.
+- <ins>**Guild Permissions**</ins>: Only officers are allowed to send DKP entries to other players, this includes Syncs and Single-Entry submissions. This is handled by the guild's Officer permissions.
+- <ins>**Entry Calibration**</ins>: The addon will occasionally re-calibrate your DKP totals by going through every entry in the database and recalculate the DKP totals for each member.
+- <ins>**Unique Entry Hashes**</ins>: Each entry has a unique corresponding hash that is generated with the information contained within that entry. This hash is unique to each and every entry. If someone were to find out how to decrypt and decompress an entry, change it however they wanted and send it back out for others to consume - it would be flagged, ignored and they would be outed for their devious behavior (and I hope kicked from the guild!).
