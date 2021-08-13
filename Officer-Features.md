@@ -1,3 +1,6 @@
+## Deleting Entries
+Sometimes you make a mistake, or someone decides they no longer want an item after you've already taken away their DKP. That's ok, you can delete entries by opening up the PDKP addon via the minimap, selecting the appropriate tab (Loot for items, History for all other entries), expanding the entry, and Shift Right-Clicking the Reason text. This will pop up a box allowing you to "delete" the entry. The offending entry will be marked as deleted (hidden), and the addon will automatically create a new entry with the appropriate DKP given back to the player(s) in question. 
+
 ## DKP Officer
 The DKP officer is the person in your raid who will be giving DKP out to the raid as you kill bosses and as items are being sold. Only officers are allowed to edit/be the DKP Officer. To mark someone as the DKP Officer, simply form a raid group, and right-click their unit frame, and select "Promote to DKP Officer" as shown below. This can be changed at any time by either promoting someone else or simply demoting the DKP officer.
 
