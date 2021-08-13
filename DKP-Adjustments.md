@@ -1,4 +1,7 @@
-Officers will have an additional tab in their PDKP addon called "Adjust". This will show you two new sections, one called "Entry Preview" and the other called "Entry Details". Don't worry about Entry Preview just yet, we'll get to that in a second.
+Officers will have an additional tab in their PDKP addon called "Adjust". This will show you two new sections, one called "Entry Preview" and the other called "Entry Details".
+
+## Entry Preview
+The entry preview will show you a live example of what your DKP entry will look like when you are finished creating it. This will allow you to make sure that you have the correct member(s) selected, and that your entry has all of the required information to be valid for submission.
 
 ## Entry Details
 
@@ -25,5 +28,7 @@ Once you have selected the member(s) that you want to make an adjustment for, yo
     - Amount Value: Will always be negative for Item Wins.
 - <ins>**Other**</ins>: When selecting the "Other" adjustment reason, you will see a text box appear called "Other". In this box, you can type whatever the reason is for the adjustment, or simply leave it blank.
     - Amount Value: Whatever amount you want it to be.
-- <ins>**Decay**</ins>: When selecting the "Decay" adjustment reason, you will notice that there is no amount box present. This is completely normal and expected. Decay values for weekly decay are set to 10% of a member's DKP. You can (and should) select all members of the guild, when doing a weekly decay entry. The. Eventually, this will be automated so that Officers do not have to worry about doing the weekly decay entry.
+- <ins>**Decay**</ins>: When selecting the "Decay" adjustment reason, you will notice that there is no amount box present. This is completely normal and expected. Decay values for weekly decay are set to 10% of each selected member's DKP. You can (and should) select all members of the guild, when doing a weekly decay entry. 
     - Amount Value: Hidden, but really 10%.
+
+When you are all finished with your adjustment, simply click the "Submit" button in the bottom right-hand corner of the window, and the entry will be created. Loot-related entries are placed in the "Loot" tab, and all other entries are placed in the "History" tab for easy viewing.
