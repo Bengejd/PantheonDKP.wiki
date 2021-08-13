@@ -1,5 +1,6 @@
 * [General Usage]()
 * [Officer Only]()
+    * [DKP Adjustments](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Adjustments)
     * [DKP Officer](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Officer)
 
 * [General Usage]()
@@ -8,8 +9,7 @@
     * [Raid Tools]()
     * [Syncing Data]()
 * [Officer Only]()
-    * [DKP Officer]()
-    * [DKP Adjustments]()
+
     * [
     * [Starting an Auction]()
     * [
