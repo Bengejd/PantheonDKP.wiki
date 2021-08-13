@@ -7,7 +7,7 @@ _Note: You may notice that I use a few terms interchangeably (sync, push, etc...
 - <ins>**Online**</ins>: If a member is online when an entry is created, they will automatically receive that entry when it is submitted by the officer. You do not have to do anything to get this to work, it is just how the addon communicates natively.
 - <ins>**Offline**</ins>: If a member is offline during a push, there are a few ways to ensure that they have up-to-date DKP totals in their addon, whenever they log back in.
 
-To send a push manually, you can hover over the PDKP Minimap Icon, and Shift-Right-Click the icon to open up the syncing interface. Please note: Using either of these options (Merge or Overwrite) will send data to the entire guild, and cannot be user-specific.
+To send a push manually, you can hover over the PDKP Minimap Icon, and Shift-Right-Click the icon to open up the syncing interface. Please note: Using either of these options (Merge or Overwrite) will send data to the entire guild, and is not player-specific.
 
 ## Types of Syncing
 
