@@ -1,4 +1,3 @@
-## DKP Officer
 The DKP Officer is the person in your raid who will be handling the DKP as your raid kills bosses and as items are being won, you should ideally promote the officer who has the most up-to-date addon and DKP values. Every time a new raid group is formed, this must be set. Once set, all new members of the raid who are using PDKP will automatically receive this information.
 
 ### Requirements
