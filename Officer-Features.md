@@ -1,6 +1,3 @@
-## Deleting Entries
-Sometimes you make a mistake, or someone decides they no longer want an item after you've already taken away their DKP. That's ok, you can delete entries by opening up the PDKP addon via the minimap, selecting the appropriate tab (Loot for items, History for all other entries), expanding the entry, and Shift Right-Clicking the Reason text. This will pop up a box allowing you to "delete" the entry. The offending entry will be marked as deleted (hidden), and the addon will automatically create a new entry with the appropriate DKP given back to the player(s) in question. 
-
 ## Automatic Boss Kill Detection & DKP Award Popup.
 
 By default when a boss is killed in a 25 man raid, the DKP officer will receive a popup saying "Gruul the Dragonkiller was killed! Award 10 DKP?" and they can either accept or decline that award. If accepted, everyone in the raid will automatically receive 10 DKP for that boss kill.
