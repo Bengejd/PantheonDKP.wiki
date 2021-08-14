@@ -26,3 +26,6 @@ If you have a large guild, you can search the member's table via the search bar 
 ## Resetting your database
 
 You can reset your database (completely wipe it) back to its default setting you can type `/pdkp databaseReset` or Right clicking the Minimap icon while holding Ctrl-Alt-Shift. I would not recommend doing this unless you are experiencing some really weird database issues, are testing out the addon, or something that cannot be resolved via a push or overwrite.
+
+***
+[Previous Page](https://github.com/Bengejd/PantheonDKP/wiki) | [Next Page](https://github.com/Bengejd/PantheonDKP/wiki/Bidding-on-Items)
