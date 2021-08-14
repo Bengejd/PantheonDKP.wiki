@@ -22,3 +22,7 @@ The filters section allows you to filter who is shown in the member's table. Thi
 ## Search
 
 If you have a large guild, you can search the member's table via the search bar at the bottom left of the addon interface.
+
+## Resetting your database
+
+You can reset your database (completely wipe it) back to its default setting you can type `/pdkp databaseReset` or Right clicking the Minimap icon while holding Ctrl-Alt-Shift. I would not recommend doing this unless you are experiencing some really weird database issues, are testing out the addon, or something that cannot be resolved via a push or overwrite.
