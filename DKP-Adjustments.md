@@ -46,3 +46,6 @@ Once you have located the entry that you want to delete, expand the entry in que
 You will also notice that the addon will create a new entry with the reason set as "DKP Correction", with the appropriate DKP given back. This is to simplify syncing. As a result, entries are never truly deleted from the database and are instead marked as deleted - which hides them, and then an inverse duplicate entry is created to "revert" it.
 
 All entries in the database can be "deleted", as well as their corresponding "DKP Correction" entries, with the exception of "Decay" entries. If you delete a correct Decay entry, you must re-create the Decay entry manually.
+
+***
+[Previous Page](https://github.com/Bengejd/PantheonDKP/wiki/Loot-History) | [Next Page](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Officer)
