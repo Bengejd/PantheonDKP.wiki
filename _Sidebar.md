@@ -16,3 +16,6 @@
 ***
 ### Guild Leader Only
 * [Guild Permissions](https://github.com/Bengejd/PantheonDKP/wiki/Guild-Permissions)
+
+### Future
+* [Planned Features](https://github.com/Bengejd/PantheonDKP/wiki/Planned-Features)
