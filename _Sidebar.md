@@ -4,6 +4,8 @@
 * [DKP Costs](https://github.com/Bengejd/PantheonDKP/wiki/Winning-an-Item)
 * [Raid Tools](https://github.com/Bengejd/PantheonDKP/wiki/Raid-Tools)
 * [Loot Systems](https://github.com/Bengejd/PantheonDKP/wiki/Supported-Loot-Systems)
+* [DKP History](https://github.com/Bengejd/PantheonDKP/wiki/History-Tab)
+* [Loot History](https://github.com/Bengejd/PantheonDKP/wiki/Loot-History)
 ***
 ### Officer Only
 * [DKP Adjustments](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Adjustments)
