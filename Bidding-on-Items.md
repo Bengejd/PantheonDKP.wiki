@@ -9,10 +9,15 @@ There are a number of things pictured:
 2. <ins>Pending Bid</ins>: When you have submitted a bid, this will tell you how much you've currently bidded (since it's a blind bid system).
 3. <ins>Bidders</ins>: The bidder's window can be opened or closed via the arrow towards the top righthand side of the screen. While an auction is active, you will only be able to see the names of the bidders in the order that the bids were submitted. When the auction has finished, the bid amounts will be revealed and sorted in order of their amount (with the winner at the top).
 
-## No addon or addon disabled
+## Bidding without the addon
 
 If a player does not have the addon enabled or downloaded (shame on them!) they can still submit bids and get how much DKP they have, from the DKP officer. All they have to do is whisper the raid's designated DKP officer one of the following commands:
 
-* `!bid #` - This will submit a bid with the amount of DKP that you specify. If your bid is accepted (you have enough DKP) you will receive an automatic response back saying `"Your bid was received"`
+* `!bid #` - This will submit a bid with the amount of DKP that you specify. 
+    * <ins>Bid accepted</ins>: If your bid is accepted (you have enough DKP) you will receive an automatic response back saying `"Your bid was received"`. 
+    * <ins>Bid denied</ins>: If your bid is denied for some reason (not enough DKP, didn't submit a number, etc...) you will receive a whisper back letting you know why.
 * `!bid max` - This will submit a bid for the max amount of DKP that you currently have.
 * `!dkp` - This will respond with how much DKP you currently have.
+* `!cap` - This will respond with the highest amount of DKP in the guild, as well as the highest amount of DKP in your raid group.
+
+Note: You will always receive a response back from the DKP officer if you have used the correct whisper command. Keep your eye on your whispers, and if you did not receive a response, you either typed the command wrong, whispered the wrong person, or the DKP officer was not set before the bids started.
