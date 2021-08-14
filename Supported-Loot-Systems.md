@@ -10,3 +10,5 @@ I have plans for future systems to be implemented, but I would like to get the a
 - Suicide Kings
 - Spend All
 - Shrouding
+***
+[Previous Page](https://github.com/Bengejd/PantheonDKP/wiki/Raid-Tools) | [Next Page](https://github.com/Bengejd/PantheonDKP/wiki/History-Tab)
