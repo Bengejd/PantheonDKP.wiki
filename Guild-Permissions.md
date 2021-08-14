@@ -9,3 +9,6 @@ Since you are the only one who can alter guild permissions, you should probably 
 7. Can edit the Officer-Notes of guild members.
 
 A player that meets the above criteria will be considered an officer regardless of their rank in the guild and will be able to have full control of the addon and its features. Remember, only Guild Officers can be the DKP Officer in a raid.
+
+***
+[Previous Page](https://github.com/Bengejd/PantheonDKP/wiki/Syncing-DKP) | [Next Page](https://github.com/Bengejd/PantheonDKP/wiki/Planned-Features)
