@@ -18,3 +18,6 @@ To demote someone from DKP officer, you can either:
 2. Right-click the existing DKP Officer, and click "Demote from DKP Officer". 
 
 When you do this, everyone in the raid will receive a message stating that: "original_DKP_Officer is no longer the DKP Officer" and "new_DKP_Officer is now the DKP Officer".
+
+***
+[Previous Page](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Adjustments) | [Next Page](https://github.com/Bengejd/PantheonDKP/wiki/Boss-Kills)
