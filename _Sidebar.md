@@ -2,7 +2,7 @@
 * [Officer Only]()
     * [DKP Adjustments](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Adjustments)
     * [DKP Officer](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Officer)
-    * [Boss Kills]()
+    * [Boss Kills](https://github.com/Bengejd/PantheonDKP/wiki/Boss-Kills)
     * [Starting an Auction](https://github.com/Bengejd/PantheonDKP/wiki/Starting-an-Auction)
     * [Syncing DKP](https://github.com/Bengejd/PantheonDKP/wiki/Syncing-DKP)
 
