@@ -10,7 +10,6 @@
     * [Accessing PDKP]()
     * [Bidding]()
     * [Raid Tools]()
-* [Officer Only]()
 
 * [Guild Leader Only]()
     * [Addon Permission]()
