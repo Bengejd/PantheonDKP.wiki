@@ -13,4 +13,4 @@
 * [Syncing DKP](https://github.com/Bengejd/PantheonDKP/wiki/Syncing-DKP)
 ***
 ### Guild Leader Only
-* [Guild Permissions]()
+* [Guild Permissions](https://github.com/Bengejd/PantheonDKP/wiki/Guild-Permissions)
