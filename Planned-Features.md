@@ -1,5 +1,7 @@
 These are some of the planned features that I have for PDKP. If you think of or discover a feature in another addon that you wish to be present in PDKP that isn't present in this list, feel free to submit a feature request or DM me in discord.
 
+# Thought Out Features
+
 ### Auctioning
 
 - [ ] Add the ability for the DKP officer to remove "faulty" or "troll" bids.
@@ -22,6 +24,8 @@ These are some of the planned features that I have for PDKP. If you think of or 
 
 ### Misc
 - [ ] Ability to create weekly "Rosters" within the addon.
+
+# Ideas
 
 ### Optimize Raid Groups
 - [ ] Allow for a single-click button to optimize the raid groups for maximum DPS from the Raid-Tools window.
@@ -47,7 +51,8 @@ Players can set themselves as being "benched" in-game, this requires them to log
 They can then, play any other character on their account that has the PDKP addon enabled, and is in the guild. They must be online within +- 10 minutes of a boss kill in order to receive automatic benched DKP for that kill.
 Officers can request that they join the raid group via a "request" button. The benched list will be accessible via the raid-tools frame.
 
-### Addon Development
+# Addon Development
+- [ ] Version checker that disables your addon if it is incompatible with the latest release.
 - [ ] Create a link somewhere in the addon that will give you the link to the issue tracker.
 - [ ] Create a system that will allow for detection of "Catastrophic Failures" of the addon, and provide the developer with the necessary addon information.
 - [ ] Unregister WhoIsDKP after it has already been set, but re-register when joining a group.
