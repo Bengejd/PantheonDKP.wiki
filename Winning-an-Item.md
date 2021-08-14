@@ -7,3 +7,5 @@ In PDKP how much you spend on an item really boils down to how much you bid, who
 - <ins>**Multiple Bidders**</ins>: If multiple players bid on an item, the player with the highest bid wins it for the second-highest bid + 1 DKP.
 
 In the event of a tie, the players who tied will /roll to determine the winner. Whomever the winner is will spend the exact amount of DKP that their bid was.
+***
+[Previous Page](https://github.com/Bengejd/PantheonDKP/wiki/Bidding-on-Items) | [Next Page](https://github.com/Bengejd/PantheonDKP/wiki/Raid-Tools)
