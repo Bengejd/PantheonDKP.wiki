@@ -2,6 +2,7 @@
     * [Item Bids](https://github.com/Bengejd/PantheonDKP/wiki/Bidding-on-Items)
     * [DKP Costs](https://github.com/Bengejd/PantheonDKP/wiki/Winning-an-Item)
     * [Raid Tools](https://github.com/Bengejd/PantheonDKP/wiki/Raid-Tools)
+    * [Loot Systems](https://github.com/Bengejd/PantheonDKP/wiki/Supported-Loot-Systems)
 ***
 * [Officer Only]()
     * [DKP Adjustments](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Adjustments)
