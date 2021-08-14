@@ -5,7 +5,7 @@ Since you are the only one who can alter guild permissions, you should probably 
 3. Can Promote guild members.
 4. Can Demote guild members.
 5. Can Invite new members
-6. can Kick guild members
+6. Can Kick guild members
 7. Can edit the Officer-Notes of guild members.
 
 A player that meets the above criteria will be considered an officer regardless of their rank in the guild and will be able to have full control of the addon and its features. Remember, only Guild Officers can be the DKP Officer in a raid.
