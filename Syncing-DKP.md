@@ -58,3 +58,6 @@ There are a number of guards in place to prevent tampering of DKP totals and Ent
 - <ins>**Guild Permissions**</ins>: Only officers are allowed to send DKP entries to other players, this includes Syncs and Single-Entry submissions. This is handled by the guild's Officer permissions.
 - <ins>**Entry Calibration**</ins>: The addon will occasionally re-calibrate your DKP totals by going through every entry in the database and recalculate the DKP totals for each member.
 - <ins>**Unique Entry Hashes**</ins>: Each entry has a unique corresponding hash that is generated with the information contained within that entry. This hash is unique to each and every entry. If someone were to find out how to decrypt and decompress an entry, change it however they wanted and send it back out for others to consume - it would be flagged, ignored and they would be outed for their devious behavior (and I hope kicked from the guild!).
+
+***
+[Previous Page](https://github.com/Bengejd/PantheonDKP/wiki/Starting-an-Auction) | [Next Page](https://github.com/Bengejd/PantheonDKP/wiki/Guild-Permissions)
