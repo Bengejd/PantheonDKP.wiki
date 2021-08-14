@@ -22,3 +22,5 @@ If a player does not have the addon enabled or downloaded (shame on them!) they 
 * `!cap` - This will respond with the highest amount of DKP in the guild, as well as the highest amount of DKP in your raid group.
 
 Note: You will always receive a response back from the DKP officer if you have used the correct whisper command. Keep your eye on your whispers, and if you did not receive a response, you either typed the command wrong, whispered the wrong person, or the DKP officer was not set before the bids started.
+***
+[Previous Page](https://github.com/Bengejd/PantheonDKP/wiki/General-Usage) | [Next Page](https://github.com/Bengejd/PantheonDKP/wiki/Winning-an-Item)
