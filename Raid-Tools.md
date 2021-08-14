@@ -32,7 +32,7 @@ Promote leadership allows the raid leader to quickly give all officers in the ra
 Loot threshold is used to set the loot level to "common" in your raid because Blizzard does not allow you to set loot to Common in-game without the use of Macros or addons. This option needs to be re-set if the Master Looter changes after the loot threshold has been set due to Blizzard automatically reverting it.
 
 ## Invite Commands
-This allows you to create a custom set of invite commands that players can whisper to be sent an automatic invite to your group. By default, these whispers will be filtered out of your chat window, and have the default value of "inv" or "invite", but can be changed to whatever you would like. Players who send inv requests will also automatically accept the invite request by default.
+This allows you to create a custom set of invite commands that players can whisper to be sent an automatic invite to your group. By default, these whispers will be filtered out of your chat window, and have the default values of "inv" or "invite", but can be changed to whatever you would like. Players who send inv requests will also automatically accept the invite request by default.
 
 ![Raid-Tools-Full-2](https://github.com/Bengejd/PantheonDKP/blob/release/Media/Github/raid-tools-full-2.jpg)
 
