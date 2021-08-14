@@ -13,3 +13,6 @@ Currently, only 25 man raids are eligible for DKP. These tend to be smaller raid
 5. (P3) - Battle for Mount Hyjal
 6. (P3) - Black Temple
 7. (P5) - The Sunwell
+
+***
+[Previous Page](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Officer) | [Next Page](https://github.com/Bengejd/PantheonDKP/wiki/Starting-an-Auction)
