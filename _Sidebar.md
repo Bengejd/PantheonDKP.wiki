@@ -1,4 +1,5 @@
 * [General Usage](https://github.com/Bengejd/PantheonDKP/wiki/General-Usage)
+    * [Item Bids](https://github.com/Bengejd/PantheonDKP/wiki/Bidding-on-Items)
 * [Officer Only]()
     * [DKP Adjustments](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Adjustments)
     * [DKP Officer](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Officer)
