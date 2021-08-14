@@ -1,5 +1,6 @@
 * [General Usage](https://github.com/Bengejd/PantheonDKP/wiki/General-Usage)
     * [Item Bids](https://github.com/Bengejd/PantheonDKP/wiki/Bidding-on-Items)
+    * [Winning an Item](https://github.com/Bengejd/PantheonDKP/wiki/Winning-an-Item)
     * [Raid Tools](https://github.com/Bengejd/PantheonDKP/wiki/Raid-Tools)
 ***
 * [Officer Only]()
