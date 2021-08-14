@@ -51,3 +51,6 @@ Officers can request that they join the raid group via a "request" button. The b
 - [ ] Create a link somewhere in the addon that will give you the link to the issue tracker.
 - [ ] Create a system that will allow for detection of "Catastrophic Failures" of the addon, and provide the developer with the necessary addon information.
 - [ ] Unregister WhoIsDKP after it has already been set, but re-register when joining a group.
+
+***
+[Previous Page](https://github.com/Bengejd/PantheonDKP/wiki/Guild-Permissions)
