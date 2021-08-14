@@ -1,4 +1,4 @@
-* [General Usage]()
+* [General Usage](https://github.com/Bengejd/PantheonDKP/wiki/General-Usage)
 * [Officer Only]()
     * [DKP Adjustments](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Adjustments)
     * [DKP Officer](https://github.com/Bengejd/PantheonDKP/wiki/DKP-Officer)
