@@ -44,3 +44,5 @@ This allows you to specify that you do not want PUGS to be able to whisper for a
 
 ## Invite Spam
 This allows you to send out a guild message every 90 seconds, for 15 minutes. This is mostly to allow you to go AFK while the group is forming, letting players know who is doing the raid invites, and get an automatic invite via the invite system if they whisper you.
+***
+[Previous Page](https://github.com/Bengejd/PantheonDKP/wiki/Winning-an-Item) | [Next Page](https://github.com/Bengejd/PantheonDKP/wiki/Supported-Loot-Systems)
