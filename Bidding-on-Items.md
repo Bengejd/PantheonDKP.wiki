@@ -14,7 +14,7 @@ There are a number of things pictured:
 If a player does not have the addon enabled or downloaded (shame on them!) they can still submit bids and get how much DKP they have, from the DKP officer. All they have to do is whisper the raid's designated DKP officer one of the following commands:
 
 * `!bid #` - This will submit a bid with the amount of DKP that you specify. 
-    * <ins>Bid accepted</ins>: If your bid is accepted (you have enough DKP) you will receive an automatic response back saying `"Your bid was received"`. 
+    * <ins>Bid accepted</ins>: If your bid is accepted (you have enough DKP) you will receive an automatic response message back saying `"Your bid was received"`. 
     * <ins>Bid denied</ins>: If your bid is denied for some reason (not enough DKP, didn't submit a number, etc...) you will receive a whisper back letting you know why.
 * `!bid max` - This will submit a bid for the max amount of DKP that you currently have.
 * `!dkp` - This will respond with how much DKP you currently have.
