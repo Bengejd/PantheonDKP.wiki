@@ -1,0 +1,11 @@
+- Blind Bid (currently use a version of this).
+- Fixed Price
+- Zero Sum
+- Merit
+- Suicide Kings
+- Spend All
+- One-More
+- Shrouding
+- Loot Council
+- Weighted Rolls
+- Ni Karma
