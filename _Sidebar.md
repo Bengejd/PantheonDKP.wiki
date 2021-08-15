@@ -19,3 +19,4 @@
 
 ### Future
 * [Planned Features](https://github.com/Bengejd/PantheonDKP/wiki/Planned-Features)
+* [Loot System Documentation](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation)
