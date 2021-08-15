@@ -29,13 +29,6 @@ Here is a list of loot systems that are commonly used by various guilds. I am no
     - Example: Item_DKP_Cost = 25 DKP, Number_Of_Raid_Members = 25, `25/25 = +1 DKP` for each member of the raid 
     - _Note: the +1 DKP includes the person who won the item - effectively offsetting the price by 1 DKP._
 
-## Merit
-
-#### Item Costs
--
-
-#### Earning DKP
-- 
 
 ## Suicide Kings
 
@@ -69,14 +62,6 @@ Here is a list of loot systems that are commonly used by various guilds. I am no
 #### Earning DKP
 - 
 
-## Loot Council
-
-#### Item Costs
--
-
-#### Earning DKP
-- 
-
 ## Weighted Rolls
 
 #### Item Costs
@@ -93,3 +78,10 @@ Here is a list of loot systems that are commonly used by various guilds. I am no
 #### Earning DKP
 - 
 
+## Loot Council
+
+#### Item Costs
+-
+
+#### Earning DKP
+- 
