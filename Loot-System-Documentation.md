@@ -2,6 +2,7 @@
 Here is a list of loot systems that are commonly used by various guilds. I am not sure if all of these will be officially supported, but at the very least, it's something to learn from. Systems collected from [WowFandom.com](https://guildrelationswow.fandom.com/wiki/Guild_Loot_Distribution_Systems#DKP_Systems).
 
 | [Blind Bid](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation/#blind-bid) | [Fixed Price](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation/#fixed-price) | [Zero Sum](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation/#zero-sum) | [Suicide Kings](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation/#suicide-kings) | [Merit](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation/#merit) | [Spend All](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation/#spend-all) | [One More](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation/#one-more) | [Shrouding](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation/#shrouding) | [Loot Council](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation/#loot-council) | [Weighted Rolls](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation/#weighted-rolls) 
+
 | [Ni Karma](https://github.com/Bengejd/PantheonDKP/wiki/Loot-System-Documentation/#ni-karma) |
 
 ## Blind Bid
