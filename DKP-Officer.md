@@ -6,7 +6,7 @@ There are two requirements for someone to be the raid's DKP Officer, assuming th
 2. They must be in your raid group.
 
 ### Promote to DKP Officer
-To promote someone to DKP Officer you must right-click their player frame (either in raid frames, or their character frame) and click the button that says "Promote to DKP Officer", as shown below.
+To promote someone to DKP Officer you must right-click their player frame (either in raid frames, or their character frame) and click the button that says "Promote to DKP Officer", as shown below. This will also automatically promote the DKP Officer to "Raid Assistant" for Raid Warning purposes.
 
 ![Promote_To_DKP_Officer](https://github.com/Bengejd/PantheonDKP/blob/release/Media/Github/Promote_to_dkp.jpg)
 
