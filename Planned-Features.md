@@ -11,13 +11,13 @@ These are some of the planned features that I have for PDKP. If you think of or 
 
 ### DKP
 
-- [ ] Allow Phase decay's to occur (50%).
+- [x] Allow Phase decay's to occur (50%).
 - [ ] Add the Lockouts tab interface
-- [ ] Add the options tab interface
+- [x] Add the options tab interface
     - [ ] Opt: Auto Accept Invite Option
-    - [ ] Opt: Enable / Disable invite whisper filters
+    - [x] Opt: Enable / Disable invite whisper filters
     - [ ] Opt: Enable / Disable Comm Cache when in non-guild instances
-    - [ ] Opt: Enable / Disable Comms when in a non-guild party, raid or battleground (would disable the above opt).
+    - [x] Opt: Enable / Disable Comms when in a non-guild party, raid or battleground (would disable the above opt).
 - [ ] Allow for new Adjustment reasons to be added on the fly.
 - [ ] Allow for Boss Kills (+10) & Decay (-10%) amounts to be altered by the Guild Master.
 - [ ] Enable PUG DKP totals to be seen in the member's list.
